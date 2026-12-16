@@ -1,0 +1,10 @@
+services:
+  dormhub-api:
+    build: .
+    container_name: dormhub_api
+    ports:
+      - "8000:8000"
+    volumes:
+      - .:/app
+    environment:
+      - PYTHONUNBUFFERED=1
